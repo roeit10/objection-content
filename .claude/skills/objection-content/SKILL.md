@@ -72,7 +72,8 @@ description: Turn the objections that keep coming up in sales calls into an ongo
 
 ## שלב 2 - ההתנגדויות (רק אם אין דוח קיים) → `references/collect.md`
 
-אותו תהליך כמו בניתוח ההתנגדויות: השיחות מ-Timeless (או קבצים / וואטסאפ) → `prep_calls.py` → קריאה
+קודם שואלים על איזו תקופה, כשמושכים מ-Timeless (`AskUserQuestion`: "30 הימים האחרונים" · "90 הימים האחרונים" · "כל השיחות" · Other).
+ואז אותו תהליך כמו בניתוח ההתנגדויות: השיחות מ-Timeless (או קבצים / וואטסאפ) → `prep_calls.py` → קריאה
 מלאה → `findings.json` לפי `references/findings.md` → `verify_count.py` (כל ציטוט נבדק, הספירה בקוד).
 
 ```bash
